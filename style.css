@@ -1,0 +1,126 @@
+:root {
+  /* Define your base colors here */
+  --primary-blue: #e1e1e1;
+} 
+
+/* The Base Button Style */
+.toggle-btn {
+    /* Layout */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 22px;
+    min-width: 90px;
+    
+    /* Typography */
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #080808;
+    
+    /* Aesthetics */
+    background-color: var(--primary-blue); 
+    border: none;
+    border-radius: 50px; /* Perfect pill shape */
+    cursor: pointer;
+    
+    /* The "Clickable" Shadow */
+    box-shadow: 0 4px 0px #5b5b5b; 
+    
+    /* Animation */
+    transition: all 0.1s ease-in-out;
+    outline: none;
+}
+
+/* Hover State: The button gets slightly brighter */
+.toggle-btn:hover {
+    background-color: color-mix(in srgb, var(--primary-blue), white 20%);
+    transform: translateY(-1px);
+    box-shadow: 0 5px 0px #1a252f;
+}
+
+/* Active State: The button "sinks" when you click it */
+.toggle-btn:active {
+    transform: translateY(3px); /* Moves down to cover the shadow */
+    box-shadow: 0 1px 0px #1a252f; /* Shadow shrinks to look pressed */
+}
+
+/* Optional: Variation for a "Positive" green button */
+.btn-green {
+    background-color: #27ae60;
+    box-shadow: 0 4px 0px #1e8449;
+}
+.btn-green:hover { background-color: #2ecc71; box-shadow: 0 5px 0px #1e8449; }
+.btn-green:active { box-shadow: 0 1px 0px #1e8449; }
+
+/* Ensure the body doesn't have weird default margins */
+.template-body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Centers the card vertically in your test view */
+    background-color: transparent; /* Allows the overview page color to show through */
+}
+
+/* The "Big Colored Card" */
+.card {
+    /* Exact dimensions you requested */
+    width: 300px; 
+    height: 120px;
+    
+    /* Layout: Pushes text left and checkbox right */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px;
+    padding: 0 30px; /* 30px margin/padding on the inside left and right */
+    
+    /* Styling */
+    border: 3px solid #000000; /* Darker border (3px) */
+    border-radius: 12px;       /* Rounded corners */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Soft shadow for "depth" */
+    
+    /* Transition makes the hover effect smooth */
+    transition: transform 0.2s ease;
+}
+
+/* Color Variation */
+/* Color Variation */
+/* Color Variation */
+
+.card-blue {
+    background-color: color-mix(in srgb, var(--primary-blue), blue 25%);
+}
+.card-red {
+    background-color: color-mix(in srgb, var(--primary-blue), blue 25%);
+}
+
+.card:hover {
+    transform: scale(1.08); /* Slight "pop" when you hover over it */
+}
+
+
+/* Text Styling */
+/* Text Styling */
+/* Text Styling */
+/* Text Styling */
+.card-label {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: white; /* White text looks best on colored backgrounds */
+    cursor: pointer;
+    user-select: none; /* Prevents text highlighting when clicking fast */
+}
+
+/* Checkbox Styling */
+.card-checkbox {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    accent-color: #2c3e50; /* Changes the 'check' color to match the border */
+}
